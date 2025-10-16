@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Dashboard</string>
+    <string name="title_status">Estado del Sistema</string>
+    <string name="btn_reset">🔁 Restablecer Alarma</string>
+    <string name="label_ip">Mi IP: %1$s</string>
+    <string name="label_port">Puerto: %1$s</string>
+</resources>
