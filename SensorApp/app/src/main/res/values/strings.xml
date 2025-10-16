@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Sensor PIR</string>
+    <string name="btn_detect">🚨 Detectar Movimiento</string>
+    <string name="btn_stop">⛔ Parar Alarma</string>
+    <string name="hint_ip">IP del Dashboard (ej: 192.168.4.1)</string>
+    <string name="hint_port">Puerto (ej: 5000)</string>
+    <string name="local_ip">Mi IP: %1$s</string>
+    <string name="default_port">5000</string>
+    <string name="status_alarm_active">🚨 ALARMA ACTIVADA</string>
+    <string name="status_alarm_stopped_manual">✅ Alarma detenida (manual)</string>
+    <string name="status_alarm_reset_server">✅ Alarma restablecida (por servidor)</string>
+    <string name="status_idle">Sistema en reposo</string>
+</resources>
